@@ -3,6 +3,14 @@
 밴 태그 기능(시급) 및 어드민 페이지
 
 트위터에서 GIF 받아오기
+(poster="https://pbs.twimg.com/tweet_video_thumb/FRYWXUgWQAA0SbW.jpg" src="https://video.twimg.com/tweet_video/FRYWXUgWQAA0SbW.mp4" type="video/mp4")
+데이터 저장시 poster 에서 src 로 되어있는 식으로 변경해서 저장
+프론트에 
+      <video muted autoplay loop>
+        <source src="videos/Network.mp4" type="video/mp4">
+        <strong>Your browser does not support the video tag.</strong>
+      </video>
+추가해서 해당 칸에 넣고 파일 확장자 체크해서 사진 또는 비디오로 틀어주고, 다운시에는 GIF로 변경해서 전달하는 구조
 
 방송 목록 구하기
 
